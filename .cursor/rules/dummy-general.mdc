@@ -1,0 +1,9 @@
+---
+description: Dummy always-on rule for testing Cursor rules in this repo
+alwaysApply: true
+---
+
+# General (dummy)
+
+- Prefer small, focused changes when editing this playground repo.
+- Treat rules here as examples; replace with real project guidance when needed.

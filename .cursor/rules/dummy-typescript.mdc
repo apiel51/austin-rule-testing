@@ -1,0 +1,17 @@
+---
+description: Dummy TypeScript conventions for file-scoped rule testing
+globs: **/*.{ts,tsx}
+alwaysApply: false
+---
+
+# TypeScript (dummy)
+
+- Use explicit return types on exported functions.
+- Avoid `any`; use `unknown` and narrow when handling untyped data.
+
+```typescript
+// Example shape only
+export function add(a: number, b: number): number {
+  return a + b;
+}
+```

@@ -1,0 +1,10 @@
+---
+description: Dummy testing guidance when working with test files
+globs: **/*.{test,spec}.{ts,tsx,js,jsx}
+alwaysApply: false
+---
+
+# Tests (dummy)
+
+- Name tests after behavior, not implementation details.
+- Prefer one main assertion per test when practical; use `describe` blocks to group cases.
