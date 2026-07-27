@@ -1,4 +1,4 @@
 {
   "name": "austin-rule-testing",
-  "install": "npm install -g pnpm"
+  "install": "corepack enable && corepack prepare pnpm@latest --activate"
 }
