@@ -1,4 +1,4 @@
 {
   "name": "austin-rule-testing",
-  "install": "echo 'Repo has no package manifests; skipping dependency install'"
+  "install": "if [ -f pnpm-lock.yaml ]; then corepack enable && pnpm install --frozen-lockfile; elif [ -f package-lock.json ]; then npm ci; elif [ -f yarn.lock ]; then corepack enable && yarn install --frozen-lockfile; elif [ -f package.json ]; then npm install; elif [ -f requirements.txt ]; then pip install -r requirements.txt; elif [ -f pyproject.toml ]; then pip install -e .; else echo 'No dependency manifest found; nothing to install.'; fi"
 }
