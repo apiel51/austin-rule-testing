@@ -1,4 +1,4 @@
 {
   "name": "austin-rule-testing",
-  "install": "echo 'Repo has no package manifests; skipping dependency install'"
+  "install": "npm ci"
 }
