@@ -1,5 +1,14 @@
 # austin-rule-testing
 
-Dummy commit for PR check testing.
+A Next.js playground app. The home page sends a note to a server action, which accepts it when the text is present and within 140 characters.
 
-Another dummy commit.
+## Scripts
+
+```bash
+npm install
+npm run dev
+npm test
+npm run lint
+```
+
+Open http://localhost:3000.
