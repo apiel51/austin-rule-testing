@@ -1,0 +1,72 @@
+:root {
+  color-scheme: light;
+  --ink: #1c1915;
+  --ink-soft: #5c564c;
+  --paper: #f4efe4;
+  --sheet: #fbf7ef;
+  --plaster: #e7e1d4;
+  --line: #d9d0c1;
+  --oxide: #b8431f;
+  --oxide-deep: #8c3014;
+  --moss: #234237;
+  --moss-wash: #e4efe8;
+  font-family: Figtree, "Avenir Next", "Segoe UI", sans-serif;
+  background-color: var(--plaster);
+  background-image:
+    linear-gradient(rgba(28, 25, 21, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(28, 25, 21, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--ink);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--oxide);
+  outline-offset: 3px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.kicker {
+  margin: 0;
+  color: var(--oxide-deep);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.mono {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
